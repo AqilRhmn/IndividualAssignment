@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="@color/tnb_light_bg">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Select Month"
+            android:textColor="@color/text_dark"
+            android:textStyle="bold" />
+
+        <Spinner
+            android:id="@+id/spinnerMonth"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/spinner_rounded_background"
+            android:popupBackground="@drawable/edit_text_rounded"
+            android:spinnerMode="dropdown"
+            android:overlapAnchor="false" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Electricity Usage (kWh)"
+            android:textColor="@color/text_dark"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/etUnits"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Min 1 - Max 1000"
+            android:inputType="number"
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/edit_text_rounded"
+            android:paddingHorizontal="12dp"
+            android:textColor="@color/text_dark"
+            android:textColorHint="@color/text_light" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="8dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Rebate Percentage: "
+                android:textColor="@color/text_dark"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvRebateVal"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0%"
+                android:textColor="@color/tnb_red"
+                android:textStyle="bold"/>
+        </LinearLayout>
+
+        <SeekBar
+            android:id="@+id/sbRebate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="5"
+            android:progress="0"
+            android:layout_marginBottom="24dp" />
+
+        <Button
+            android:id="@+id/btnCalculate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Calculate &amp; Save"
+            android:backgroundTint="@color/tnb_blue"
+            android:textColor="@color/white" />
+
+        <Button
+            android:id="@+id/btnGoToHistory"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="View History"
+            android:layout_marginTop="8dp"
+            android:backgroundTint="@color/tnb_blue_dark"
+            android:textColor="@color/white" />
+
+        <Button
+            android:id="@+id/btnGoToAbout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="About App"
+            android:layout_marginTop="8dp"
+            android:backgroundTint="@color/text_light"
+            android:textColor="@color/white" />
+
+        <LinearLayout
+            android:id="@+id/layoutOutput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginTop="24dp"
+            android:padding="16dp"
+            android:background="@drawable/edit_text_rounded"
+            android:visibility="gone">
+
+            <TextView
+                android:id="@+id/tvResultTotalCharges"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Total Charges: RM 0.00"
+                android:textSize="16sp"
+                android:textColor="@color/text_dark"/>
+
+            <TextView
+                android:id="@+id/tvResultFinalCost"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Final Cost (After Rebate): RM 0.00"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="@color/tnb_blue"
+                android:layout_marginTop="8dp"/>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

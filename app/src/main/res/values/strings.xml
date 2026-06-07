@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">BillCalc - Bill Estimator</string>
+    <string name="title_calculator">Bill Calculator</string>
+    <string name="title_history">Saved Calculations</string>
+    <string name="title_detail">Record Details</string>
+    <string name="title_about">Developer Profile</string>
+
+    <string name="usage_instructions">
+        How to use BillCalc:\n\n
+        1. Select the calculation month from the dropdown.\n
+        2. Enter your total electricity consumption in kWh (Must be between 1 and 1000 kWh).\n
+        3. Slide the rebate bar to select your applicable rebate percentage (0% to 5%).\n
+        4. Tap \"Calculate And Save\" to view the broken down block tariffs and automatically save the record.\n
+        5. Navigate to \"View History\" to inspect, modify, or delete past entries.
+    </string>
+</resources>

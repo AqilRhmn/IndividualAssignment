@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="tnb_blue">#005CA9</color>
+    <color name="tnb_blue_dark">#003F77</color>
+    <color name="tnb_red">#E31B23</color>
+    <color name="tnb_light_bg">#F4F7FA</color>
+    <color name="text_dark">#1A1A1A</color>
+    <color name="text_light">#667085</color>
+    <color name="white">#FFFFFF</color>
+    <color name="red_error">#D32F2F</color>
+</resources>
