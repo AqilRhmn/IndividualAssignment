@@ -41,7 +41,7 @@
             android:id="@+id/tvGithubUrl"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="https://github.com/your-github-username/IndividualAssignment"
+            android:text="https://github.com/AqilRhmn/IndividualAssignment.git"
             android:textColor="@color/tnb_blue"
             android:textStyle="bold"
             android:layout_marginTop="12dp"
